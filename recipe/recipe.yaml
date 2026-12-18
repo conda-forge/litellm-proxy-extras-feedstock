@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.95"
+  version: "0.4.129"
 
 package:
   name: litellm-proxy-extras
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/litellm-proxy-extras/litellm_proxy_extras-${{ version }}.tar.gz
-  sha256: 7c063b3763ce680bee2579d4bad3ff3bb6d378753bf81ec5e244ccf0e22d2ad0
+  sha256: d42d6b9cdbeb872e15247b2f5d54015508b0b4d206190a7a20b0791a2e0b66b5
 
 build:
   number: 0
